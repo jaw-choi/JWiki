@@ -4,8 +4,6 @@ date: 2026-11-26
 tags: [aws, rds, postgresql, fastapi, redis, pitr, upgrade, cloudformation, iac, security]
 ---
 
-# AWS 쇼핑몰 백엔드 실습 정리 (Part 03 ~ 07)
-
 > 쇼핑몰 백엔드를 **만들고**(Part 03·04), 장애와 변경으로부터 **지키고**(Part 05·06), 같은 환경을 **코드로 재현**(Part 07)한 하루 기록.
 > 계정 ID, 엔드포인트 일부, 비밀번호는 모두 가렸다.
 
@@ -229,3 +227,8 @@ tags: [aws, rds, postgresql, fastapi, redis, pitr, upgrade, cloudformation, iac,
 
 ### 포트폴리오
 8. 이 문서 + Part 07 포스트모템을 묶어 "장애 대응·복구 경험"으로 정리 (아키텍처 그림, ERD, 측정값, 타임라인, 업그레이드 전후 검증표)
+
+<!-- nav -->
+---
+
+← [[02.AI-클라우드/수업노트/2026-11-25|2026-11-25 AWS 수업 정리]] · [[02.AI-클라우드/수업노트/index|목차]] · [[02.AI-클라우드/수업노트/2026-11-26-shop-lab-incident-report|쇼핑몰 장애 대응 보고서 (Part 07 shop-lab)]] →

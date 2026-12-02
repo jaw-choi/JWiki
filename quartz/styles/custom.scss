@@ -1,3 +1,43 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// 한글 가독성
+article {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-height: 1.8;
+}
+
+article h2 {
+  margin-top: 2.2rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+// 표: 헤더 강조, 줄무늬
+article table {
+  border-collapse: collapse;
+  th {
+    background: var(--highlight);
+  }
+  tr:nth-child(even) td {
+    background: color-mix(in srgb, var(--lightgray) 25%, transparent);
+  }
+}
+
+// 수업노트 하단 이전·목차·다음 링크
+article hr + p:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+// 콜아웃 안 내부 링크의 진한 배경 제거
+.callout a.internal {
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

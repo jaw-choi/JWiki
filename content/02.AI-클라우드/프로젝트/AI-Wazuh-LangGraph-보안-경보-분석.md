@@ -9,8 +9,6 @@ tags:
   - LangGraph
 ---
 
-# AI 코드 에이전트와 함께 구축한 Wazuh 보안 경보 분석 시스템
-
 ## 프로젝트 개요
 
 Claude·ChatGPT 웹과 Claude Code·Codex 코드 에이전트를 활용한 바이브코딩으로, 연습용 취약 웹앱 OWASP Juice Shop에서 발생한 공격 요청을 Wazuh로 탐지하고 OWASP Top 10 기준으로 분류한 뒤 LangGraph가 조사 보고서를 생성하는 실습 시스템을 구축했다.

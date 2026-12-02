@@ -2,16 +2,10 @@
 title: JWiki
 ---
 
-# JWiki
-
 > [!tip] 게임 클라이언트 개발자에서 AI 서비스 개발자로
 > 게임 개발 4기(Unreal, C++)를 마치고 지금은 AI·클라우드 과정에서 LLM 에이전트와 AWS를 배우며 만들고 있습니다. 배운 것은 이 위키에, 만든 것은 포트폴리오에 남깁니다.
 
-| 바로가기 | 링크 |
-|---|---|
-| 게임 포트폴리오 | https://jaw-choi.github.io/ |
-| AI 포트폴리오 | https://jaw-choi.github.io/ai.html |
-| GitHub | https://github.com/jaw-choi |
+[🎮 게임 포트폴리오](https://jaw-choi.github.io/) · [🤖 AI 포트폴리오](https://jaw-choi.github.io/ai.html) · [GitHub](https://github.com/jaw-choi)
 
 ## 어디서부터 볼까요
 

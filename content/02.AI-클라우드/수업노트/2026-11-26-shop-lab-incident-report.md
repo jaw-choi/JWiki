@@ -211,3 +211,8 @@ S9에서 꺼진 Ca·CacheKey·Ssm 장애는 실제로도 나타나지 않음 (�
 - [ ] CloudFormation `shop-lab` 스택 삭제 → DELETE_COMPLETE 및 CLI로 실제 삭제 확인
 - [ ] 직접 만든 리소스(스택이 모름): 오전 `shop-pitr`, `shop-snapshot-test`, 수동 스냅샷 `shop-before-incident`, `shop-pre-upgrade`
 - [ ] 서울 리전 test- EC2·RDS·EBS·스냅샷 잔존 여부 확인, 청구 대시보드 확인
+
+<!-- nav -->
+---
+
+← [[02.AI-클라우드/수업노트/2026-11-26-aws-shop-backend-lab|AWS 쇼핑몰 백엔드 실습 정리 (Part 03 ~ 07)]] · [[02.AI-클라우드/수업노트/index|목차]] · [[02.AI-클라우드/수업노트/2026-11-26|2026-11-26 AWS 수업 정리]] →
