@@ -41,3 +41,13 @@ article hr + p:last-child {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+// 그래프 뷰 크기 (기본: 사이드바 250px, 전체 그래프 80vw x 80vh)
+body .graph > .graph-outer {
+  height: 420px;
+}
+
+body .graph > .global-graph-outer > .global-graph-container {
+  width: 95vw;
+  height: 92vh;
+}
