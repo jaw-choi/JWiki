@@ -33,7 +33,7 @@ title: JWiki
 | 시기 | 내용 |
 |---|---|
 | 2018.03 | 🎓 계명대학교 디지펜게임공학전공 복수학위 입학 |
-| 2019.08 ~ 2021.03 | 🪖 육군 복무 (만기 제대) |
+| 2019.08 ~ 2021.03 | 🎖️ 육군 복무 (만기 제대) |
 | 2022.07 | ✈️ 미국 DigiPen Institute of Technology 진학 (계명대 공동 학위 과정, 컴퓨터공학 RTIS) |
 | 2024.01 ~ 2024.04 | 💼 A Round Entertainment 소프트웨어 엔지니어 인턴 (미국, 원격) · React Native, Firebase로 App Store 출시 앱 JOOPI 개발 |
 | 2024.04 | 🎓 DigiPen 컴퓨터공학 학사 졸업 |
