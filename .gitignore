@@ -1,18 +1,25 @@
-# 옵시디언 시스템 파일 제외
-content/.obsidian/workspace.json
-content/.obsidian/workspace-mobile.json
-content/.obsidian/graph.json
-content/.obsidian/appearance.json
-content/.trash/
+# 화이트리스트 방식: 기본은 전부 제외, 블로그(Quartz)에 필요한 것만 허용
+# 새 회사 폴더·자소서·개인 파일을 만들어도 자동으로 제외된다.
+/*
+!/.gitignore
+!/.github/
+!/content/
+!/quartz/
+!/package.json
+!/package-lock.json
+!/quartz.config.yaml
+!/quartz.ts
+!/tsconfig.json
+!/globals.d.ts
+!/index.d.ts
 
-# Smart Connections 임베딩 캐시 (용량 크고 매번 변경됨)
-content/.smart-env/
+# content 안에서도 제외 (플러그인 설정에 API 키·토큰, Copilot 대화 기록)
+/content/.obsidian/
+/content/copilot/
+/content/.smart-env/
+/content/.trash/
 
-# AI 관련 캐시나 큰 용량의 에셋이 있다면 추가
-*.exe
-*.dll
-
-# Quartz
+# Quartz 빌드 산출물
 .quartz-cache/
 .quartz/plugins/
 public/
@@ -21,80 +28,5 @@ package-lock.json.bak
 prof/
 tsconfig.tsbuildinfo
 quartz/cli/tui/dist/
-
-# 개인정보, 지원서, 자소서, 학습 원본은 공개 저장소에 올리지 않음 (사이트는 content 폴더만 사용)
-/111퍼센트/
-/AI Cloud/
-/AI 준비.md
-/AICE Associate 계획서.md
-/AI활용역량평가_프롬프트와결과_복습정리.md
-/CJ대한통운/
-/LG에너지솔루션/
-/LG유플러스/
-/NC AI/
-/Opic 대비.md
-/Pasted image 20261015111707.png
-/SK AIGEN/
-/SK AX/
-/SK머티리얼즈/
-/SK인텔릭스/
-/Transcript.pdf
-/_자소서_공통정보.md
-/iM증권/
-/kt ds/
-/nexon_ai_test_guide1.md
-/nexon_ai_test_guide2.md
-/understanding_quiz.md
-/understanding_study_guide.md
-/네이버/
-/네이버웹툰/
-/넥슨/
-/넥슨 AI 코딩 대비 gpt 대화 _ sesac 강사님.md
-/넥슨_MSW_AI_Toolkit_넥토리얼_면접대비.md
-/넥슨면접_interview_answers.md
-/넥슨면접최종.md
-/넥토 AI 코테 준비 _Claude.md
-/넥토 AI 코테 준비 _GPT.md
-/넥토 인터뷰 예상질문261005 업데이트.md
-/넥토리얼 내가 낸 지원서.md
-/넥토리얼_AI면접_모의세트_v3.md
-/넥토리얼_AI면접_모의세트_v4.md
-/넥토리얼_AI면접_모의세트_v5.md
-/넥토리얼_ai_coding_test_guide.md
-/넵튠/
-/넷마블네오/
-/당근/
-/딜로이트 안진회계법인/
-/라이너스/
-/라이온하트 스튜디오/
-/롯데e커머스/
-/면접준비_interview_questions.md
-/무제 1.md
-/무제.base
-/비즈테크아이/
-/빅분기 계획서 9.5.md
-/사람인/
-/슈퍼센트/
-/스마일게이트/
-/시프트업/
-/에스제이테크놀로지/
-/엘지경영개발원/
-/이스트게임즈/
-/인터로이드/
-/일동홀딩스/
-/잡코리아/
-/제이에이치솔루션/
-/종합계획.md
-/카카오/
-/카카오모빌리티/
-/카카오뱅크/
-/컴투스/
-/코난테크놀로지/
-/코코아소프트/
-/크래프톤/
-/크래프톤 ai.md
-/티맵모빌리티/
-/퍼블릭에이아이/
-/플레이스토리/
-/한국인프라/
-/현대오토에버/
+*.exe
+*.dll
