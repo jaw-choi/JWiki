@@ -30,3 +30,5 @@ tsconfig.tsbuildinfo
 quartz/cli/tui/dist/
 *.exe
 *.dll
+
+_dify/
